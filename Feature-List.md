@@ -3,12 +3,13 @@
 ## 1. Hosting on Heroku
 * Hosted on a live link
 
-## 2. OAuthorization
+## 2. OAuthentication
 * Users can sign up, sign in, log out
 * Users can use a demo login to access features without creating an account
 
-## 3. Amazon Product API
+## 3. Etsy Product API
 * Data will be populated by the Amazon Product API
+* https://www.etsy.com/developers/documentation/reference/listing
 
 ## 4. Products
 * Users can view a list of products
